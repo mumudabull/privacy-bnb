@@ -4,8 +4,8 @@ import { describe, it } from "node:test";
 import { SOCIAL_CARD } from "./social-card.ts";
 
 describe("social card", () => {
-  it("uses a fresh absolute image URL on hack.darkswap.app", () => {
-    assert.equal(SOCIAL_CARD.url, "https://hack.darkswap.app/og-darkswap-bnb-hack.png");
+  it("uses a fresh absolute image URL on bnb.darkswap.app", () => {
+    assert.equal(SOCIAL_CARD.url, "https://bnb.darkswap.app/og-darkswap-bnb-hack.png");
     assert.equal(SOCIAL_CARD.width, 1200);
     assert.equal(SOCIAL_CARD.height, 630);
     assert.equal(SOCIAL_CARD.type, "image/png");

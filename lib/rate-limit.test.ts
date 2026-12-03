@@ -84,7 +84,7 @@ describe("consumeRateLimit", () => {
 });
 
 describe("enforceRateLimit", () => {
-  const request = new Request("https://hack.darkswap.app/api/mcp", {
+  const request = new Request("https://bnb.darkswap.app/api/mcp", {
     headers: { "x-real-ip": "203.0.113.40" },
   });
 

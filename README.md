@@ -6,7 +6,7 @@
 
 **A trading interface for BNB Chain’s native privacy layer.** DarkSwap brings its intent-based swap experience to BNB Chain New L1. The Bangkok build reads the live shielded pool and lets judges walk through a public swap rehearsal with a capped quoting agent.
 
-**Live demo:** [hack.darkswap.app](https://hack.darkswap.app) · [简体中文](https://hack.darkswap.app/hack/zh) · [technical page](https://hack.darkswap.app/)
+**Live demo:** [bnb.darkswap.app](https://bnb.darkswap.app) · [简体中文](https://bnb.darkswap.app/hack/zh) · [technical page](https://bnb.darkswap.app/)
 
 [Run the demo](#run-the-demo) · [What stays public](#what-stays-public) · [HackQuest submission notes](./docs/hackquest-submission.md) · [CoinMarketCap × Atlas write-up](./docs/cmc-atlas-writeup.md)
 
@@ -26,7 +26,7 @@
 | Capability | Network or environment | Status |
 | --- | --- | --- |
 | ShieldedPool reads | BNB Chain New L1 devnet · `1105` | Live read-only RPC integration. Pool at `0x0000000000000000000000000000000000005000`. |
-| Quote agent and spend cap | Local CLI, MCP, and the `agent-bnb` Vercel project | `quote_swap` is available over stdio and via the read-only HTTP endpoint at `/api/mcp`, live at `https://hack.darkswap.app/api/mcp`. The Python agent also serves `GET /health` and `POST /quote` from `agent/app.py` when the `agent-bnb` project’s Root Directory is `agent`. Optional Claude parsing is unchanged. |
+| Quote agent and spend cap | Local CLI, MCP, and the `agent-bnb` Vercel project | `quote_swap` is available over stdio and via the read-only HTTP endpoint at `/api/mcp`, live at `https://bnb.darkswap.app/api/mcp`. The Python agent also serves `GET /health` and `POST /quote` from `agent/app.py` when the `agent-bnb` project’s Root Directory is `agent`. Optional Claude parsing is unchanged. |
 | Swap rehearsal and oracle guard | Local Anvil · `31337` | Executable public flow with a demo AMM, cleartext notes, and a mock AggregatorV3 feed. |
 | Atlas BNB/USD | BSC testnet · `97` | [`0x3957d289ee9C38272377786787ea34F9dd29788D`](https://testnet.bscscan.com/address/0x3957d289ee9C38272377786787ea34F9dd29788D). Confirmed by the Atlas team, read on chain. 18 decimals. The quote uses it with no key. |
 | CoinMarketCap BNB/USD | CoinMarketCap Pro API | Compared as well when `CMC_API_KEY` is set. With the key unset, that half of the check is skipped. |

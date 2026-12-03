@@ -26,7 +26,7 @@ export const HACK_PATHS: Record<HackLocale, string> = {
 const CANONICAL_SENTENCE = "swap 0.04 bnb to rNOTE privately";
 
 /** Public MCP endpoint on the hackathon host. The route is app/api/mcp/route.ts. */
-const MCP_PUBLIC_URL = "https://hack.darkswap.app/api/mcp";
+const MCP_PUBLIC_URL = "https://bnb.darkswap.app/api/mcp";
 
 /** Same name as QUOTE_TOOL_NAME in lib/mcp-server.ts. The parity test keeps them equal. */
 const MCP_TOOL_NAME = "quote_swap";

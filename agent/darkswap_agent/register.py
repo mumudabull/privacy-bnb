@@ -42,7 +42,7 @@ def mcp_endpoint_url(public_url: str) -> str:
 
 
 BSC_TESTNET_RPC = "https://bsc-testnet-dataseed.bnbchain.org"
-PUBLIC_ENDPOINT = "https://hack.darkswap.app"
+PUBLIC_ENDPOINT = "https://bnb.darkswap.app"
 
 
 def register_agent() -> int:
@@ -53,7 +53,7 @@ def register_agent() -> int:
     if not private_key or not password:
         print(
             "ERC-8004 registration needs PRIVATE_KEY and WALLET_PASSWORD.\n"
-            "AGENT_PUBLIC_URL defaults to https://hack.darkswap.app and its /api/mcp\n"
+            "AGENT_PUBLIC_URL defaults to https://bnb.darkswap.app and its /api/mcp\n"
             "endpoint is published in the registration. Override it for another host.\n"
             "The SDK signs with the key and encrypts a keystore under the password.\n"
             "On BSC testnet (chain 97) registration is gas-free via MegaFuel, so the\n"

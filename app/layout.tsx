@@ -1,3 +1,9 @@
+/**
+ * File: app/layout.tsx
+ * Purpose: Root HTML shell and site metadata. Loads the shared fonts and
+ * sets the canonical URL, title, description, and social card for every page.
+ */
+
 import type { Metadata } from "next";
 import { Source_Sans_3, Space_Mono } from "next/font/google";
 import { SOCIAL_CARD } from "@/lib/social-card";
@@ -16,7 +22,7 @@ const mono = Space_Mono({
   display: "swap",
 });
 
-const siteUrl = "https://hack.darkswap.app";
+const siteUrl = "https://bnb.darkswap.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
