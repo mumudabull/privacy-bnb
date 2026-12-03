@@ -209,13 +209,13 @@ describe("hackathon page copy", () => {
     assert.equal(english.agents.title, "An AI swap agent, and an API for yours");
     assert.match(english.agents.intro, /public rehearsal/);
     assert.match(chinese.agents.intro, /公开演练/);
-    assert.equal(english.agents.mcpUrl, "https://hack.darkswap.app/api/mcp");
+    assert.equal(english.agents.mcpUrl, "https://bnb.darkswap.app/api/mcp");
     assert.equal(chinese.agents.mcpUrl, english.agents.mcpUrl);
     assert.equal(english.agents.mcpTool, QUOTE_TOOL_NAME);
     assert.equal(chinese.agents.mcpTool, QUOTE_TOOL_NAME);
     assert.equal(english.agents.mcpMethod, "POST");
     assert.equal(chinese.agents.mcpMethod, "POST");
-    assert.match(english.agents.mcpBody, /POST https:\/\/hack\.darkswap\.app\/api\/mcp, tool quote_swap/);
+    assert.match(english.agents.mcpBody, /POST https:\/\/bnb\.darkswap\.app\/api\/mcp, tool quote_swap/);
     assert.equal(
       english.heroSubline,
       "An AI swap agent, and an MCP API other agents can call on BNB. Built by the team behind darkswap.app on Solana and NEAR.",

@@ -1,4 +1,4 @@
-"""Social card for hack.darkswap.app.
+"""Social card for bnb.darkswap.app.
 
 A 1200x630 Open Graph / Twitter image: dark base, gold-to-purple gradient,
 the DarkSwap mark, and BNB hackathon copy. No venue, price, or privacy claim.

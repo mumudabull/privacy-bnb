@@ -15,7 +15,7 @@ afterEach(() => {
 });
 
 function mcpRequest(body: unknown, address = "203.0.113.20"): Request {
-  return new Request("https://hack.darkswap.app/api/mcp", {
+  return new Request("https://bnb.darkswap.app/api/mcp", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -105,7 +105,7 @@ describe("POST /api/mcp rate limit", { concurrency: false }, () => {
     }) as typeof fetch;
     try {
       const response = await POST(
-        new Request("https://hack.darkswap.app/api/mcp", {
+        new Request("https://bnb.darkswap.app/api/mcp", {
           method: "POST",
           headers: { "content-type": "application/json", "x-real-ip": "203.0.113.40" },
           body: JSON.stringify({
@@ -137,7 +137,7 @@ describe("POST /api/mcp rate limit", { concurrency: false }, () => {
     globalThis.fetch = (async () => new Response(null, { status: 204 })) as typeof fetch;
     try {
       const response = await POST(
-        new Request("https://hack.darkswap.app/api/mcp", {
+        new Request("https://bnb.darkswap.app/api/mcp", {
           method: "POST",
           headers: { "content-type": "application/json", "x-real-ip": "203.0.113.41" },
           body: JSON.stringify({ jsonrpc: "2.0", id: 7, method: "ping" }),

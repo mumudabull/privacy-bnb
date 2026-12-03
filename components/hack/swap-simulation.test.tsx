@@ -16,7 +16,7 @@ import { HACK_COPY } from "../../lib/hack-copy.ts";
 import { RECORDED_REHEARSAL_TX, RECORDED_REHEARSAL_TX_URL } from "../../lib/network.ts";
 
 const dom = new JSDOM("<!doctype html><html><body></body></html>", {
-  url: "https://hack.darkswap.app/hack",
+  url: "https://bnb.darkswap.app/hack",
   pretendToBeVisual: true,
 });
 

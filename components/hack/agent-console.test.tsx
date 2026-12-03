@@ -10,7 +10,7 @@ import { JSDOM } from "jsdom";
 import { act, createElement, type ReactElement } from "react";
 import type { Root } from "react-dom/client";
 const dom = new JSDOM("<!doctype html><html><body></body></html>", {
-  url: "https://hack.darkswap.app/hack",
+  url: "https://bnb.darkswap.app/hack",
   pretendToBeVisual: true,
 });
 

@@ -12,7 +12,7 @@ import type { Root } from "react-dom/client";
 import { HACK_COPY, type HackLocale } from "../../lib/hack-copy.ts";
 
 const dom = new JSDOM("<!doctype html><html><body></body></html>", {
-  url: "https://hack.darkswap.app/hack",
+  url: "https://bnb.darkswap.app/hack",
   pretendToBeVisual: true,
 });
 
